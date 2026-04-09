@@ -1,0 +1,22 @@
+[
+  {
+    "type": "DSA",
+    "question": "Can you explain how the Two Pointers technique works and give an example of a problem where it would be the optimal approach?",
+    "answer": "The Two Pointers technique involves using two indices to iterate through a data structure, typically an array or a string, to solve problems related to pairs or subarrays efficiently. By moving the pointers based on certain conditions, we can find elements that sum to a specific target without needing a nested loop. An optimal problem for this is finding a pair that sums to a target in a sorted array, where one pointer starts at the beginning and the other at the end. We move the pointers inwards based on whether the sum is smaller or larger than the target."
+  },
+  {
+    "type": "HR",
+    "question": "Tell me about a time you had a disagreement with a team member. How did you handle it, and what was the outcome?",
+    "answer": "In a previous project, a team member and I disagreed on the architectural approach. I handled it by scheduling a 1-on-1 meeting to understand their perspective. We openly discussed the pros and cons of both approaches. By finding common ground on our shared goals for performance and maintainability, we ended up combining aspects from both of our ideas, resulting in a significantly more resilient and well-received architecture."
+  },
+  {
+    "type": "DBMS",
+    "question": "What is the difference between a clustered and a non-clustered index in SQL? How would you choose which one to use?",
+    "answer": "A clustered index determines the physical order of data in a table, so there can only be one clustered index per table. A non-clustered index stores a separate pointer mapping to the data structure and does not alter the physical order of the rows, allowing multiple non-clustered indices per table. You would use a clustered index for columns frequently used in range queries or sorting. You would use a non-clustered index for exact-match lookups that occur frequently on columns that are not the primary sorting basis."
+  },
+  {
+    "type": "OS",
+    "question": "Can you describe what a race condition is and mention a few ways to prevent it in a multi-threaded application?",
+    "answer": "A race condition occurs when two or more threads attempt to access shared data simultaneously and modifying the data depends on the unpredictable sequence or timing of thread execution. To prevent this, we use synchronization mechanisms. The most common ways are utilizing Mutexes (Mutual Exclusions) to lock critical sections, Semaphores to control access counts, or Monitors to simplify thread safety. Additionally, using immutable data structures completely prevents race conditions from mutating state."
+  }
+]
